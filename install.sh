@@ -41,7 +41,7 @@ if [[ ! -d "$HOME/.config/.git" ]]; then
         warn "~/.config is not empty. Moving contents to ~/.config.bak"
         mv "$HOME/.config" "$HOME/.config.bak"
     fi
-    git clone --recursive https://github.com/lohit-dev/.config.git "$HOME/.config"
+    git clone --recursive https://github.com/suriya-l/dotfiles.git "$HOME/.config"
     
     # 3. Transfer execution to the cloned repo
     info "Repository cloned successfully! Launching installer..."
